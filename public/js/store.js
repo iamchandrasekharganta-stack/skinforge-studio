@@ -134,7 +134,7 @@
     }
   }
 
-  // Dedicated /skins/{slug} interactive 3D mockup + 5-category select
+  // Dedicated /skins/{slug} interactive 3D mockup + 3-category select
   var stage3d = document.getElementById('stage3d');
   var shell3d = document.getElementById('device3dShell');
   var variantSelect = document.getElementById('variantSelect');
@@ -247,7 +247,7 @@
       });
     }
 
-    // Live 5-Category Dropdown switch
+    // Live 3-Category Dropdown switch
     if (variantSelect) {
       variantSelect.addEventListener('change', function () {
         var opt = variantSelect.options[variantSelect.selectedIndex];

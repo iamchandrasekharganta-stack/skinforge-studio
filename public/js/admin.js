@@ -7,6 +7,8 @@
   var nameInput = document.getElementById('adminSkinName');
   var swatchInput = document.getElementById('adminSwatchHex');
   var accentInput = document.getElementById('adminAccentHex');
+  var sheetCatSelect = document.getElementById('adminSheetCategory');
+  var kindSelect = document.getElementById('adminProductKind');
   var labelEl = document.getElementById('adminPreviewLabel');
 
   if (!stage || !shell || !face) return;
@@ -43,16 +45,37 @@
   stage.addEventListener('pointerup', stop);
   stage.addEventListener('pointercancel', stop);
 
+  var currentMockup = 'phone';
+  var applyAdminClasses = function () {
+    var finish = sheetCatSelect ? sheetCatSelect.value : 'roll';
+    shell.className = 'device-3d-shell is-' + currentMockup + ' finish-' + finish;
+  };
+
   document.querySelectorAll('[data-admin-mockup]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var kind = btn.getAttribute('data-admin-mockup') || 'phone';
+      currentMockup = btn.getAttribute('data-admin-mockup') || 'phone';
       document.querySelectorAll('[data-admin-mockup]').forEach(function (b) {
         b.classList.toggle('is-active', b === btn);
       });
-      shell.className = 'device-3d-shell is-' + kind;
-      if (labelEl) labelEl.textContent = (nameInput && nameInput.value ? nameInput.value : '3D LIVE PREVIEW') + ' · ' + kind.toUpperCase();
+      applyAdminClasses();
+      if (labelEl) labelEl.textContent = (nameInput && nameInput.value ? nameInput.value : '3D LIVE PREVIEW') + ' · ' + currentMockup.toUpperCase();
     });
   });
+
+  if (sheetCatSelect) {
+    sheetCatSelect.addEventListener('change', function () {
+      if (kindSelect && sheetCatSelect.value === 'roll') kindSelect.value = 'vinyl_roll';
+      else if (kindSelect && kindSelect.value === 'vinyl_roll' && sheetCatSelect.value !== 'roll') kindSelect.value = 'printed_sheet';
+      applyAdminClasses();
+    });
+  }
+  if (kindSelect && sheetCatSelect) {
+    kindSelect.addEventListener('change', function () {
+      if (kindSelect.value === 'vinyl_roll') sheetCatSelect.value = 'roll';
+      else if (sheetCatSelect.value === 'roll') sheetCatSelect.value = 'embossed';
+      applyAdminClasses();
+    });
+  }
 
   document.querySelectorAll('[data-admin-angle]').forEach(function (btn) {
     btn.addEventListener('click', function () {

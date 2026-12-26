@@ -45,7 +45,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
     slug: 'trademark',
     title: 'Trademark & IP Notice',
     body: (s) => `
-      <p>Third-party product names including iPhone, MacBook, Chromebook, Microsoft Surface, Samsung, Sony, Canon, Fujifilm, and PlayStation are registered trademarks of their respective owners and are used strictly under nominative fair use to indicate device cut compatibility.</p>
+      <p>Third-party product names including iPhone, Samsung Galaxy, Google Pixel, MacBook, PlayStation, PS5, and DualSense are trademarks of their respective owners and are used strictly under nominative fair use to indicate device cut compatibility.</p>
       <p>${escapeHtml(s.brand_name)} is an independent hardware customization brand and is not affiliated with, sponsored by, or endorsed by any device manufacturer. Submit IP concerns to ${escapeHtml(s.support_email)}.</p>
     `,
   },

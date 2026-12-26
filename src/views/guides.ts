@@ -43,7 +43,7 @@ export const GUIDES: GuideDoc[] = [
     steps: [
       'Clean matte carbon, topographic, and leather-grain wraps using a slightly damp microfiber cloth.',
       'Keep in mind vinyl skins defend against key swirls, desk grit, and smudges—pair with a bumper if you need drop-impact protection.',
-      'Coordinate textures across Phone, MacBook, Charger, Camera, and PlayStation for one cohesive kit.',
+      'Coordinate textures across Phone, Laptop, and PS5 for one cohesive kit.',
     ],
     checklist: ['Microfiber wipe only', 'No harsh acetone cleaners', 'Scratch & dust barrier without case bulk'],
   },
