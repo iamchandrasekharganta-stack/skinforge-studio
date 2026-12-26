@@ -1,0 +1,14 @@
+# Runtime SQLite databases & WAL files
+data/*.sqlite
+data/*.sqlite-*
+data/.session-secret
+data/backups/
+data/uploads/
+data/feeds/
+
+# Environment & OS files
+.env
+.env.*
+*.log
+.DS_Store
+node_modules/

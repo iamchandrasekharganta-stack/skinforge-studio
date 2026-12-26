@@ -1,0 +1,21 @@
+{
+  "name": "skinforge-studio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Commercial Multi-Device Skins Storefront & No-Code Owner CMS ($0 local build)",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "seed": "node src/cli.ts seed",
+    "sync:dry": "node src/cli.ts sync --dry-run",
+    "sync": "node src/cli.ts sync",
+    "health": "node src/cli.ts health",
+    "backup": "node src/cli.ts backup",
+    "test": "node --test tests/store.test.ts",
+    "verify": "node tests/verify-all.ts"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

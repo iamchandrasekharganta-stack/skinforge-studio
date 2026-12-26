@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+      <defs>
+        <linearGradient id="cbG" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#2c313d"/>
+          <stop offset="50%" stop-color="#14171f"/>
+          <stop offset="100%" stop-color="#232732"/>
+        </linearGradient>
+        <pattern id="tw" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+          <rect width="14" height="14" fill="#14161b"/>
+          <rect width="7" height="7" fill="url(#cbG)"/>
+          <rect x="7" y="7" width="7" height="7" fill="#2e3442" opacity="0.82"/>
+          <line x1="0" y1="0" x2="7" y2="0" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+        </pattern>
+        <radialGradient id="cbV" cx="35%" cy="28%" r="80%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+          <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
+        </radialGradient>
+      </defs>
+      <rect width="320" height="320" fill="url(#tw)"/>
+      <rect width="320" height="320" fill="url(#cbV)"/>
+      <ellipse cx="160" cy="145" rx="110" ry="110" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="24"/>
+    </svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+      <defs>
+        <radialGradient id="tpG" cx="50%" cy="45%" r="75%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.16"/><stop offset="100%" stop-color="#1b1d24"/></radialGradient>
+      </defs>
+      <rect width="320" height="320" fill="#1b1d24"/><rect width="320" height="320" fill="url(#tpG)"/>
+      <g fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-opacity="0.52">
+        <ellipse cx="165" cy="175" rx="165" ry="118" transform="rotate(-18 165 175)"/>
+        <ellipse cx="165" cy="175" rx="140" ry="96" transform="rotate(-18 165 175)"/>
+        <ellipse cx="165" cy="175" rx="115" ry="76" transform="rotate(-18 165 175)"/>
+        <ellipse cx="165" cy="175" rx="90" ry="56" transform="rotate(-18 165 175)"/>
+        <ellipse cx="165" cy="175" rx="64" ry="38" transform="rotate(-18 165 175)"/>
+        <ellipse cx="165" cy="175" rx="38" ry="22" transform="rotate(-18 165 175)"/>
+        <ellipse cx="165" cy="175" rx="16" ry="9" transform="rotate(-18 165 175)"/>
+        <circle cx="74" cy="74" r="56"/><circle cx="74" cy="74" r="38"/><circle cx="74" cy="74" r="20"/>
+      </g>
+      <path d="M-10 295 C95 215, 200 175, 330 58" fill="none" stroke="#fbbf24" stroke-width="3"/>
+    </svg>
